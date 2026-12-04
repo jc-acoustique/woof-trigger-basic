@@ -45,7 +45,8 @@ The first configure downloads JUCE 8.0.15 (a few minutes). The plugin is in `bui
 
 Free for personal, non-commercial use. Using it in music or audio that is sold or earns money (sales, streaming
 royalties, monetized videos, ads…) needs written permission from TwinRoots Audio, which may involve a fee or a share
-of the income: twinrootsaudio@gmail.com. You may not sell this plugin, a modified version of it, or its bark sounds.
+of the income: twinrootsaudio@gmail.com. Reviews, tutorials and demos are welcome, monetized or not.
+You may not sell this plugin, a modified version of it, or its bark sounds.
 The barks are original recordings (see [SOUND_LICENSES.md](SOUND_LICENSES.md)). See [LICENSE](LICENSE).
 
 This project uses the [JUCE framework](https://juce.com), which is downloaded at build time and has its own licence terms.
