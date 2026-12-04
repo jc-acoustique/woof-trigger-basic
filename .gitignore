@@ -1,0 +1,23 @@
+# Build output
+build/
+build-*/
+.vs/
+.vscode/
+*.log
+.DS_Store
+
+# Plugin binaries
+*.vst3
+*.component
+
+# Audio: only the four barks in assets/kits/ are versioned
+*.wav
+*.mp3
+*.aif
+*.aiff
+*.flac
+!assets/kits/**/*.wav
+
+# Private notes and video material are never versioned
+_prive/
+_video/

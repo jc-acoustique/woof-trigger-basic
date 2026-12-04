@@ -1,0 +1,37 @@
+Woof Trigger Basic — Licence
+Copyright (c) 2026 TwinRoots Audio. All rights not granted below are reserved.
+
+Personal, non-commercial use only.
+
+You may, free of charge:
+  1. Use this software, built from this source code, in personal, non-commercial
+     projects, and share the results free of charge (for example a free download or a
+     video that is not monetized).
+  2. Study and modify the source code, and build it for your own use.
+  3. Share this source code or modified versions of it, free of charge, provided that
+     this licence and the copyright notice above are kept, and modified versions are
+     clearly marked as modified and do not use the name "Woof Trigger".
+
+You may not, without written permission from TwinRoots Audio:
+  4. Use this software, or audio made with it, in music or any other audio that is
+     sold or earns money (sales, streaming royalties, monetized videos, advertising,
+     films, games, podcasts). Permission may be given in exchange for a fee or a
+     share of the income.
+
+You may not:
+  5. Sell, rent or license this software or any modified version of it, in source or
+     compiled form, or include it in a product or service that is sold.
+  6. Sell the bark sounds in assets/kits/ (original recordings by TwinRoots Audio), on
+     their own or in a sound library.
+
+To ask for permission: twinrootsaudio@gmail.com
+
+Third-party software: this project is built with the JUCE framework, which is not part
+of this repository and is downloaded at build time under its own licence
+(https://juce.com/legal/juce-8-licence/).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF
+THE SOFTWARE.
